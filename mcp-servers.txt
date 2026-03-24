@@ -1,0 +1,6 @@
+Checking MCP server health...
+
+context-mode: npx -y context-mode - ✓ Connected
+sequential-thinking: npx -y @modelcontextprotocol/server-sequential-thinking - ✓ Connected
+playwright: npx -y @playwright/mcp@latest - ✓ Connected
+context7: npx -y @upstash/context7-mcp - ✓ Connected
